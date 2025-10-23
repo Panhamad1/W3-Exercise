@@ -1,0 +1,75 @@
+/* Body setup */
+body {
+  background-color: #f0f0f5;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card styling */
+.profile-card {
+  background-color: #fff;
+  width: 300px;
+  text-align: center;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Box shadow for lift */
+  border: 2px solid #e0e0e0;
+}
+
+/* Profile picture */
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* Bio paragraph */
+.bio {
+  color: #555;
+  font-size: 14px;
+  margin: 15px;
+  margin-top:-10px;
+}
+
+/* Button styling */
+.contact-btn {
+  background-color: #7B1FA2;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover effect for the button */
+.contact-btn:hover {
+  background-color: #4A148C;
+  transform: scale(1.05);
+}
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.stats div {
+  text-align: center;
+}
+
+.stats h3 {
+  margin: 5px 0;
+  color: #4A148C;
+}
+
+.stats p {
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+}
